@@ -1,0 +1,51 @@
+.learnings {
+  margin: 60px auto;
+}
+
+.learnings_section {
+  gap: 20px;
+}
+
+.lernings_section_left,
+.lernings_section_right {
+  width: 50%;
+}
+
+.learning_item_title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: var(--gray-500);
+  cursor: pointer;
+
+  transition: all ease-in-out .3s;
+}
+
+.learning_item_title:hover {
+  transform: scale(1.1) translate(40px);
+}
+
+.lernings_section_right img {
+  transition: all ease-in .3s;
+  object-fit: cover;
+}
+
+@media only screen and (max-width: 690px){
+  .learnings_section {
+    flex-direction: column;
+  }
+  
+  .lernings_section_left,
+  .lernings_section_right {
+    width: 95%;
+  }
+
+  .lernings_section_left h4 {
+    margin-bottom: 15px;
+  }
+}
+
+@media only screen and (max-width: 550px){
+  .learning_item_title {
+    font-size: 20px;
+  }
+}

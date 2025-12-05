@@ -1,0 +1,36 @@
+.video_banners {
+  width: 100%;
+  padding: 80px 0;
+  background-color: var(--black);
+  color: #fff;
+}
+
+/* .video_banners_container {
+  display: flex;
+} */
+
+
+.video_banners_carosel {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 AUTO;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   overflow: hidden;
+}
+
+.video_banners_carosel .card {
+  border-radius: 30px;
+  position: relative;
+  height: 550px;
+}
+
+.video_banners_carosel .card video {
+  border-radius: 30px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}

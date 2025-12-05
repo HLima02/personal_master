@@ -1,0 +1,56 @@
+.tranform_grow_card {
+  padding: 20px 10px;
+  position: relative;
+  color: var(--white);
+  min-height: 380px;
+  display: flex;
+  flex: 1;
+  justify-content: flex-start;
+  align-items: flex-start;
+  transition: all ease-in-out .3s;
+}
+
+.tranform_grow_card::before {
+  content: '';
+  background: var(--black);
+  opacity: 0.8;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+  height: 100%;
+  pointer-events: none;
+}
+
+.tranform_grow_card h4 {
+  position: absolute;
+  left: -100px;
+  top: 160px;
+  z-index: 100;
+  width: 100%;
+  width: 300px;
+  font-size: 15px;
+  rotate: 90deg;
+  text-align: left;
+}
+
+.tranform_grow_card p {
+  /* display: none; */
+  position: absolute;
+  z-index: 100;
+  top: 40%;
+  text-align: left;
+}
+
+.tranform_grow_card:hover {
+  flex-grow: 4;
+}
+
+.tranform_grow_card:hover h4 {
+  transition: all ease-in-out 0.3s;
+  transform: rotate(-90deg);
+  font-size: 20px;
+  left: 20px;
+  top: 20px
+}
